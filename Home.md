@@ -15,9 +15,9 @@ MKS SGEN_L V2.0 is powerful 32-bit 3D printer control board. The CPU is LPC1769 
 
 - Configuring the hardware
   - Drivers MKS TMC2225 V1.0
-  - Drivers MKS TMC2208 V1.0
+  - Drivers MKS TMC2208 V2.0
   - Drivers MKS TMC2209 V2.0
-  - Display MKS TFT35 
+  - Display MKS TFT35/70
   - Display LCD12864
   - WIFI MKS TFT WIFI
   - Auto Bed Leveling Sensor 3D Touch 
