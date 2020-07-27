@@ -8,9 +8,10 @@ MKS SGEN_L V2.0 is powerful 32-bit 3D printer control board. The CPU is LPC1769 
   - Wiring Pinout and Size
   - Comparison between MKS SGEN_L V2.0 and MKS SGEN_L V1.0
 
+- Accessory products
+
 - Marlin firmware
   - Basic configuration
   - TMC UART mode
   - TMC SPI mode
 
-- Smoothieware firmware
