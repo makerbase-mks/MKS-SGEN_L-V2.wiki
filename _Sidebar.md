@@ -1,2 +1,2 @@
 - [SGEN_L V2 Wiki](Home)
-- [Hardware description](Hardware)
+- [Hardware description](Hardware_description)
