@@ -13,14 +13,14 @@ You can directly configure the firmware with the desired parameters from your br
 
 # Configure and compile
 - IF you download official marlin,you need change parameters suitable for MKS SGEN_L V2.0 board:
-    - platformio.ini："default_envs = **mks_robin_e3**"
-    - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
+    - platformio.ini："default_envs = **LPC1769**"
+    - configuration.h:"#define MOTHERBOARD **BOARD_MKS_SGEN_L_V2**"
 
 - IF you download the version of MKS,the configure is ok,you don't need to change it.
 
 - You can configure the firmware with the desired parameters, [Reference documents](https://marlinfw.org/docs/configuration/configuration.html),
 
 # Update marlin firmware
-- After compile marlin firmware,copy Robin_e3.bin file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)]
+- After compile marlin firmware,copy "**firmware.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> LPC1769]
 
 - Reset or repower on update firmware
