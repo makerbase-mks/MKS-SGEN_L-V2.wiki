@@ -8,7 +8,7 @@
   - [Using MKS TOOL](Using_MKS_TOOL)
 - [Configuring the hardware](Configuring_the_hardware)
   - [Drivers MKS TMC2225/2208](Drivers_MKS_TMC2225/2208)
-  - [Drivers MKS TMC2209 V2.0](Drivers_MKS TMC2209)
+  - [Drivers MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
   - [Display MKS TFT35/70](Display_MKS_TFT35/70)
   - [Display LCD12864](Display_LCD12864)
   - [WIFI MKS TFT WIFI](WIFI_MKS_TFT_WIFI)
