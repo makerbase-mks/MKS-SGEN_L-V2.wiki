@@ -20,3 +20,7 @@ You can directly configure the firmware with the desired parameters from your br
 
 - You can configure the firmware with the desired parameters, [Reference documents](https://marlinfw.org/docs/configuration/configuration.html),
 
+# Update marlin firmware
+- After compile marlin firmware,copy Robin_e3.bin file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)]
+
+- Reset or repower on update firmware
