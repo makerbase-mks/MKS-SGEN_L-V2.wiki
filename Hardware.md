@@ -1,3 +1,3 @@
-# Wiring Pinout and Size
+# SGEN_L_V2
 
 # Comparison
