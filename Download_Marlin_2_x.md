@@ -1,3 +1,4 @@
+# Download Marlin
 After install VScode, you should download the Marlin source code. To do this we will go to its official website and access the download section.
 
 Here I leave you the direct link, to that you can save some time. I usually download the firmware LATEST RELEASE, just below the word DOWNLOAD. There, click on the 2.0.x.zip link, which is the one available today for version 2.0.5.3
