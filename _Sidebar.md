@@ -1,1 +1,1 @@
-[SGEN_L V2 Wiki](Home)
+- [SGEN_L V2 Wiki](Home)
