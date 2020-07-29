@@ -24,7 +24,7 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
   - Enable EEPROM to store parameters set by LCD
     -  Configuration.h:#define EEPROM_SETTINGS
   - Enable uart mode
-    -  Configuration.h:#define X_DRIVER_TYPE  TMC2208 ()
+    -  Configuration.h:#define X_DRIVER_TYPE  TMC2208 (TMC2225 and TMC2208 setting method is the same)
   - Set current and microsteps
     -  Configuration_adv.h:#define X_CURRENT       800 (Set current to 800*1.414 ma,peak current=Value*1.414)
     -  Configuration_adv.h:#define X_MICROSTEPS    16  (Set MICROSTEPS, 16 recommended)
@@ -32,9 +32,10 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
     -  Configuration_adv.h:#define HYBRID_THRESHOLD            (enable HYBRID_THRESHOLD)
     -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
 
+- Uart mode test
 
 
-# Update marlin firmware
-- After compile marlin firmware,copy "**firmware.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> LPC1769]
 
-- Reset or repower on update firmware
+# Notice
+- TMC2208 and TMC2225 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2225 ,maybe need edit fireware
+    - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
