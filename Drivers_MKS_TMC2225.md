@@ -1,7 +1,7 @@
 MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference between TMC2225 and TMC2208 is package.The package of TMC2225 is HTSSOP,and the package of TMC2208 is QFN, so TMC2225 have better heat dissipation performance.
 
-# 
-- You can buy MKS TMC2208  [marlinfw.org](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
+# How to buy
+- MKS TMC2225 on Aliexpress  [MKS TMC2225](https://www.aliexpress.com/item/4001149124672.html)
 
 
 # Install Visual Studio Code
