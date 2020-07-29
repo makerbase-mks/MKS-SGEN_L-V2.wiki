@@ -1,4 +1,8 @@
-MKS TMC2208 and MKS TMC2225 are used in exactly the same way.Tmc2225 is the next generation product to replace tmc2208, have better price and all function of tmc2208. The only difference between TMC2225 and TMC2208 is package.The package of TMC2225 is HTSSOP,and the package of TMC2208 is QFN, so TMC2225 have better heat dissipation performance
+MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference between TMC2225 and TMC2208 is package.The package of TMC2225 is HTSSOP,and the package of TMC2208 is QFN, so TMC2225 have better heat dissipation performance.
+
+# 
+- You can buy MKS TMC2208  [marlinfw.org](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
+
 
 # Install Visual Studio Code
 - Before starting to edit Marlin, we recommend that you install a good code editor - Visual Studio Code. You can even compile Marlin directly from it.
