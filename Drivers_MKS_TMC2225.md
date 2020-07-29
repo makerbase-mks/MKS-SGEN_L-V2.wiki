@@ -3,6 +3,10 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 # How to buy
 - MKS TMC2225 on Aliexpress  [MKS TMC2225](https://www.aliexpress.com/item/4001149124672.html)
 
+- MKS TMC2208 on Aliexpress  [MKS TMC2208](https://www.aliexpress.com/item/32888980385.html)
+
+# Video Tutorials
+- MKS TMC2225 and MKS TMC2208 used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to [MKS TMC2208 V2.0 Use tutorial](https://www.youtube.com/watch?v=6RcrgmNvyeA)
 
 # Install Visual Studio Code
 - Before starting to edit Marlin, we recommend that you install a good code editor - Visual Studio Code. You can even compile Marlin directly from it.
