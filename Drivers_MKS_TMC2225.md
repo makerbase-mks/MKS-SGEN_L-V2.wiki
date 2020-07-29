@@ -33,8 +33,14 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
     -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
 
 - Uart mode test
+  - You can send to the board  M122 test uart mode is ok or not.
 
+- Change parameter 
+  - By LCD12864:
 
+  - By MKS TFT35:
+
+  - By repetier(Pronterface..):
 
 # Notice
 - TMC2208 and TMC2225 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2225 ,maybe need edit fireware
