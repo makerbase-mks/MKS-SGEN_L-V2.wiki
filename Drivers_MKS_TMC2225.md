@@ -34,7 +34,7 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 - Uart mode test
   - You can send to the board  M122 test uart mode is ok or not. If not ok,you will get nothing,if ok,you will get info like this: 
-[[Use tutorial](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_TESTOK.png)
+![UART_2208_TESTOK](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_TESTOK.png)
 
 - Change parameter 
   - By LCD12864:
