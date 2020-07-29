@@ -17,8 +17,20 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
   - Please connect the power supply when measuring voltage as well, do not connect only the USB power
   - I=Vref    Default I=1.25A
 
-# Uart mode set
+# Uart mode set(take X axis as example)
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=6RcrgmNvyeA)
+
+- Uart mode firmware set
+  - Enable EEPROM to store parameters set by LCD
+    -  Configuration.h:#define EEPROM_SETTINGS
+  - Enable uart mode
+    -  Configuration.h:#define X_DRIVER_TYPE  TMC2208 ()
+  - Set current and microsteps
+    -  Configuration_adv.h:#define X_CURRENT       800 (Set current to 800*1.414 ma,peak current=Value*1.414)
+    -  Configuration_adv.h:#define X_MICROSTEPS    16  (Set MICROSTEPS, 16 recommended)
+  - Enable low-speed Stealthchop,high-speed Spreadcycle
+    -  Configuration_adv.h:#define HYBRID_THRESHOLD            (enable HYBRID_THRESHOLD)
+    -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
 
 
 
