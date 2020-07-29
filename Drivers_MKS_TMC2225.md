@@ -8,8 +8,15 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 # Video Tutorials
 - MKS TMC2225 and MKS TMC2208 used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to [MKS TMC2208 V2.0 Use tutorial](https://www.youtube.com/watch?v=6RcrgmNvyeA)
 
-# Install Visual Studio Code
-- Before starting to edit Marlin, we recommend that you install a good code editor - Visual Studio Code. You can even compile Marlin directly from it.
+# Dir/step mode set
+- Setting method of jumper cap can be referred to Video Tutorials,Microstep setting recommend 16.
+
+- Driver current regulation
+  - Verf measures the voltage of Gnd and potentiometer middle
+  - Please DO NOT connect the motors when measuring the voltage, or it's easy to burn the drive
+  - Please connect the power supply when measuring voltage as well, do not connect only the USB power
+  - I=Vref    Default I=1.25A
+
 
 - Visual Studio Code can be freely downloaded, after you have edited Marlin and the necessary parameters,you can compile it and upload your new firmware to the printer.
 
