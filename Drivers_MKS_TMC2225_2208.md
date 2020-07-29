@@ -33,15 +33,24 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
     -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
 
 - Uart mode test
-  - You can send to the board  M122 test uart mode is ok or not. If not ok,you will get nothing,if ok,you will get info like this: 
+  - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
 ![UART_2208_TESTOK](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_TESTOK.png)
 
-- Change parameter 
-  - By LCD12864:
+- Change parameter and save
+  - By LCD12864: 
+    - Change parameter: **Configuration** -> **Advanced Settings** -> **TMC Drivers** 
+    - Save parameter: **Configuration** -> **Store Settings**
+    - Load parameter: **Configuration** -> **Load Settings**
 
-  - By MKS TFT35:
+  - By MKS TFT35: 
+    - Change parameter: **Settings** -> **Config** -> **Motor** -> **TMC currentsetting** 
+    - Save parameter: **Settings** -> **Config** -> **Gcode**  send M500
+    - Load parameter: **Settings** -> **Config** -> **Gcode**  send M501
 
   - By repetier(Pronterface..):
+    - Send M906 setting current, for example, M906 X500 setting x-axis current is 500ma
+    - Send M500 save parameter
+    - Send M501 load parameter
 
 # Notice
 - TMC2208 and TMC2225 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2225 ,maybe need edit fireware
