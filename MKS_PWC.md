@@ -15,6 +15,18 @@
     -  Configuration.h： #define PS_ON_PIN  11(根据Sgen_L V2.0设置)
 
 - How to use it
-    -  在需要
+    -  Add " **----** " at the end of the gcode file
+    -  When the gcode file is printed,3d printer will automatically turning off
+
+# Work with MKS TFT35
+- Wiring:
+
+![3d_touch_normal](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_l_3dtouch_normal.jpg)
+
+- Parameter setting
+    -  文字说明设置方法
+
+- How to use it
+    -  文字说明使用过程
 
 
