@@ -3,7 +3,7 @@
   - [Wiring Pinout and Size](Hardware_description#Wiring_Pinout_and_Size)
   - [Comparison](Hardware_description#Comparison)
 - [Marlin firmware](Marlin_firmware)
-- [Configuring the hardware](Configuring_the_hardware)
+- [Configuring the hardware]
   - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
   - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
   - [MKS TFT35/70](Display_MKS_TFT35/70)
