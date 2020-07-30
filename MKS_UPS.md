@@ -16,20 +16,22 @@
 - The power stored in MKS UPS is generally lift z axis 20mm-200mm;
 - When power supply is restored, resume printing through LCD/TFT screen.
 
-# Work with LCD12864
-- Wiring:
+# Wiring:
 
-![with 12864](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwc12864.jpg)
+![wiring](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/ups12864.jpg)
 
-- Firmware setting
-    -   Configuration.h： #define POWER_LOSS_PIN 1(根据Sgen_L V2.0设置)
-    -   Configuration.h： #define POWER_LOSS_ZRAISE  200 //rising height 200mm of Z axis after power off.
+# MKS SGEN_L Firmware setting
+- Configuration.h： #define POWER_LOSS_PIN 1(根据Sgen_L V2.0设置)
 
-# Work with MKS TFT35
-- Wiring:
+- Configuration.h： #define POWER_LOSS_ZRAISE  200 //rising height 200mm of Z axis after power off.
 
-![with tft35](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwctft35.jpg)
-
-- Parameter setting
+# How to use
+- Work with MKS TFT35
+  - Parameter setting
     -  文字说明设置方法
+  - Usage method
+    -  文字说明配合MKS TFT35使用方法
 
+- Work with LCD12864
+  - Usage method
+    -  文字说明配合LCD12864使用方法
