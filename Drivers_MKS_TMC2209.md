@@ -10,7 +10,8 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
 - TMC2209 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2209 ,maybe need edit fireware
     - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
 
-- If you don't use sensorless-homing function, remove jumper cap  "**X- Y- Z- X+ Y+**"
+- If you don't use sensorless-homing function, remove jumper cap from here:
+![MKS_SGEN_L_sensorless-homing_jumper](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_lv2_1.jpg)
 
 # Dir/step mode set
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo),microstep setting recommend 16.
