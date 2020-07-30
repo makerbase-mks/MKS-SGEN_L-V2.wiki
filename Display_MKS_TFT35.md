@@ -1,0 +1,18 @@
+# How to buy
+- MKS TFT35 on Aliexpress  [MKS TFT35](https://www.aliexpress.com/item/32891320510.html)
+
+- MKS TFT70 on Aliexpress  [MKS TFT70](https://www.aliexpress.com/item/32890948123.html)
+
+# Video Tutorials
+- Used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to 待拍摄
+
+# Motherboard connect
+- MKS TFT35 connect MKS SGEN_L V2.0 motherboard by **AUX-1**
+
+# Test
+- MKS TFT35 and MKS SGEN_L each has its own firmware.Before test, MKS TFT35 and MKS SGEN_L V2.0 must have refresh firmware.
+
+- Test process
+  - Send Gcode M114 by MKS TFT35:
+  - If not ok,you will get nothing,change **Baud rate**:
+  - Then send Gcode M114 again,until you get info like this: 
