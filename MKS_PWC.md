@@ -9,7 +9,7 @@
 # Work with LCD12864
 - Wiring:
 
-![3d_touch_normal](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_l_3dtouch_normal.jpg)
+![with 12864](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwc12864.jpg)
 
 - Firmware setting
     -  Configuration.h： #define PS_ON_PIN  11(根据Sgen_L V2.0设置)
@@ -21,7 +21,7 @@
 # Work with MKS TFT35
 - Wiring:
 
-![3d_touch_normal](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_l_3dtouch_normal.jpg)
+![with tft35](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwctft35.jpg)
 
 - Parameter setting
     -  文字说明设置方法
