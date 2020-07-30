@@ -18,7 +18,7 @@
 
 - 3D Touch replace z-axis endstop:
 
-# Firmware set
+# Firmware setting
 - 1.Enable BLTOUCH for 3D Touch
     -  Configuration.h： #define BLTOUCH
 
@@ -52,6 +52,15 @@
 - 11.Set the number of grid points 3*3 
     -  Configuration.h：#define GRID_MAX_POINTS_X 3
 
+# 3D Touch replace z-axis endstop
+-  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
+
+-  Firmware setting(after normal setting)
+   - 1.Set ...
+     -  Configuration.h：....
+   - 2.Set ...
+     -  Configuration.h：....
+
 # Adjust Z offset
 -  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
 -  If the distance between nozzle and hotbed is too large, Z offset (negative) need increase, such as: - 0.68 -- > - 1.25
@@ -59,7 +68,6 @@
 -  After adjustment, store settings, load settings ,and test again
 -  Test several times to ensure that the value of Z offset is appropriate
 
-
-
-
-
+# How to use it
+-  After a successful autolevel, save  parameters, no need level again
+-  After using for a period of time, if there is a leveling problem, can be autolevel and save parameters again
