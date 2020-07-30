@@ -6,8 +6,9 @@
 
 - If display is MKS TFT35. It can be referred to [MKS TFT35 PWC](https://www.youtube.com/watch?v=LgAlTOVyiQk)
 
-# MKS SGEN_L V2.0 work with LCD12864 and MKS PWC
+# Work with LCD12864
 - Wiring:
+
 ![3d_touch_normal](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_l_3dtouch_normal.jpg)
 
 - Firmware setting
