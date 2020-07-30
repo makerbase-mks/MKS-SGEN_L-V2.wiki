@@ -9,3 +9,7 @@
 - [Used with LCD12864 and MKS PWC](https://www.youtube.com/watch?v=_5F-S-nQG0s),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
 
 - [Used with MKS TFT35 and MKS PWC](https://www.youtube.com/watch?v=LgAlTOVyiQk),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
+
+- [Used with LCD12864 and MKS UPS](https://www.youtube.com/watch?v=kjijfYPJccI),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
+
+- [Used with MKS TFT35 and MKS UPS](https://www.youtube.com/watch?v=ZRHTnbK3fGM),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
