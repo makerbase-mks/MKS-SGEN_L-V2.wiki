@@ -62,7 +62,7 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
     - Jumper cap set "**X-**"
 
 - Sensorless-homing firmware set
-First you need finish uart mode firmware setting,after that, you need set:1.Change CHOPPER_TIMING CHOPPER 2.Enable Sensorless_homing 3.Change X_STALL_SENSITIVITY    
+    - First you need finish uart mode firmware setting,after that, you need set:1.Change CHOPPER_TIMING CHOPPER 2.Enable Sensorless_homing 3.Change X_STALL_SENSITIVITY    
     - Set the default voltage to DC supply voltage
       - Configuration_adv.h：#define CHOPPER_TIMING CHOPPER_DEFAULT_12V (According to DC supply)
     - Set Enable SENSORLESS_HOMING
