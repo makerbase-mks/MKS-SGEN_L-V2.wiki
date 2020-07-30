@@ -1,0 +1,55 @@
+Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same time,tmc2209 have better heat dissipation,support bigger current,support sensorless-homing function.
+
+# How to buy
+- MKS TMC2209 on Aliexpress  [MKS TMC2209](https://www.aliexpress.com/item/33043140087.html)
+
+# Video Tutorials
+- MKS TMC2209 V2.0 used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo)
+
+# Dir/step mode set
+- Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo),microstep setting recommend 16.
+
+- Driver current regulation
+  - Verf measures the voltage of Gnd and potentiometer middle
+  - Please DO NOT connect the motors when measuring the voltage, or it's easy to burn the drive
+  - Please connect the power supply when measuring voltage as well, do not connect only the USB power
+  - I=Vref    Default I=1.25A
+
+# Uart mode set(take X axis as example)
+- Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo)
+
+- Uart mode firmware set
+  - Enable EEPROM to store parameters set by LCD
+    -  Configuration.h:#define EEPROM_SETTINGS
+  - Enable uart mode
+    -  Configuration.h:#define X_DRIVER_TYPE  TMC2209
+  - Set current and microsteps
+    -  Configuration_adv.h:#define X_CURRENT       800 (Set current to 800*1.414 ma,peak current=Value*1.414)
+    -  Configuration_adv.h:#define X_MICROSTEPS    16  (Set MICROSTEPS, 16 recommended)
+  - Enable low-speed Stealthchop,high-speed Spreadcycle
+    -  Configuration_adv.h:#define HYBRID_THRESHOLD            (enable HYBRID_THRESHOLD)
+    -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
+
+- Uart mode test
+  - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
+![UART_2208_TESTOK](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_TESTOK.png)
+
+- Change parameter and save
+  - By LCD12864: 
+    - Change parameter: **Configuration** -> **Advanced Settings** -> **TMC Drivers** 
+    - Save parameter: **Configuration** -> **Store Settings**
+    - Load parameter: **Configuration** -> **Load Settings**
+
+  - By MKS TFT35: 
+    - Change parameter: **Settings** -> **Config** -> **Motor** -> **TMC currentsetting** 
+    - Save parameter: **Settings** -> **Config** -> **Gcode**  send M500
+    - Load parameter: **Settings** -> **Config** -> **Gcode**  send M501
+
+  - By repetier(Pronterface..):
+    - Send M906 setting current, for example, M906 X500 setting x-axis current is 500ma
+    - Send M500 save parameter
+    - Send M501 load parameter
+
+# Notice
+- TMC2209 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2209 ,maybe need edit fireware
+    - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
