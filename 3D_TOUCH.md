@@ -15,9 +15,9 @@
 
 # Connect motherboard
 - 3D Touch work with z-axis endstop:
-
+![3d_touch_normal](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_l_3dtouch_normal.jpg)
 - 3D Touch replace z-axis endstop:
-
+![3d_touch_z](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgen_l_3dtouch_z.jpg)
 # Firmware setting
 - 1.Enable BLTOUCH for 3D Touch
     -  Configuration.h： #define BLTOUCH
