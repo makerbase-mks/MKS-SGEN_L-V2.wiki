@@ -52,6 +52,14 @@
 - 11.Set the number of grid points 3*3 
     -  Configuration.h：#define GRID_MAX_POINTS_X 3
 
-# Notice
-- TMC2208 and TMC2225 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2225 ,maybe need edit fireware
-    - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
+# Adjust Z offset
+-  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
+-  If the distance between nozzle and hotbed is too large, Z offset (negative) need increase, such as: - 0.68 -- > - 1.25
+-  If the distance between nozzle and hotbed is too small, Z offset (negative) needs to be reduced
+-  After adjustment, store settings, load settings ,and test again
+-  Test several times to ensure that the value of Z offset is appropriate
+
+
+
+
+
