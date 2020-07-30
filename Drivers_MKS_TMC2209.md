@@ -27,7 +27,13 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
 
 # Uart mode set(take X axis as example)
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo)
-
+```
+  TMC UART moder set
+     O O O  M0
+     O O O  M1
+     O=O O  M2
+     O O 
+```
 - Uart mode firmware set
   - Enable EEPROM to store parameters set by LCD
     -  Configuration.h:#define EEPROM_SETTINGS
