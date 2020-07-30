@@ -8,7 +8,7 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
 
 # Dir/step mode set
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo),microstep setting recommend 16.
-  ```
+ ```
   MKS TMC2209
  MS1 | MS2 | Microstep Setting
  GND | GND | 8 microsteps
