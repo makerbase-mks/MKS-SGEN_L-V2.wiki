@@ -10,7 +10,16 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 # Dir/step mode set
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=6RcrgmNvyeA),microstep setting recommend 16.
-
+  ```
+          MKS TMC2208                      MKS TMC2225                   
+  MS1 | MS2 | Microstep Setting    MS1 | MS2 | Microstep Setting 
+  GND | GND | 8 microsteps         GND | GND | 4 microsteps 
+  VCC | GND | 2 microsteps         VCC | GND | 8 microsteps 
+  GND | VCC | 4 microsteps         GND | VCC | 16 microsteps   
+  VCC | VCC | 16 microsteps        VCC | VCC | 32 microsteps  
+  GND = Jumpers open               VCC = Jumpeers connection
+  MS1 = motherboard M0             MS2 = motherboard M1
+  ```
 - Driver current regulation
   - Verf measures the voltage of Gnd and potentiometer middle
   - Please DO NOT connect the motors when measuring the voltage, or it's easy to burn the drive
