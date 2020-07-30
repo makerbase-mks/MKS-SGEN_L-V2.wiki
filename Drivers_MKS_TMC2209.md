@@ -6,6 +6,12 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
 # Video Tutorials
 - MKS TMC2209 V2.0 used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo)
 
+# Notice
+- TMC2209 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2209 ,maybe need edit fireware
+    - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
+
+- If you don't use sensorless-homing function, remove jumper cap  "**X- Y- Z- X+ Y+**"
+
 # Dir/step mode set
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo),microstep setting recommend 16.
  ```
@@ -85,7 +91,3 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
       - Configuration_adv.h：#define SENSORLESS_HOMING 
     - Set blocking threshold,more bigger more sensitive
       - Configuration_adv.h：#define X_STALL_SENSITIVITY  125 (According to your 3d printer)
-
-# Notice
-- TMC2209 default direction opposite to A4988/DRV8825, if you change from A4988 to TMC2209 ,maybe need edit fireware
-    - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
