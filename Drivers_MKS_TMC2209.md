@@ -31,7 +31,13 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
     -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
 
 - Uart mode test
-  - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: ""
+  - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
+ ```
+    Testing X connection... OK
+    Testing Y connection... OK
+    Testing Z connection... OK
+    Testing E connection... OK
+  ```
 
 - Change parameter and save
   - By LCD12864: 
