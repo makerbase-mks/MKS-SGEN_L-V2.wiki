@@ -28,7 +28,13 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 # Uart mode set(take X axis as example)
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=6RcrgmNvyeA)
-
+```
+  TMC UART moder set
+     O O O  M0
+     O O O  M1
+     O=O O  M2
+     O O 
+```
 - Uart mode firmware set
   - Enable EEPROM to store parameters set by LCD
     -  Configuration.h:#define EEPROM_SETTINGS
@@ -43,7 +49,12 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 - Uart mode test
   - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
-![UART_2208_TESTOK](https://github.com/makerbase-mks/MKS-Robin-Nano-V2/blob/master/hardware/Image-V2/MKS_Robin_Nano_V2_UART_2209_TESTOK.png)
+ ```
+    Testing X connection... OK
+    Testing Y connection... OK
+    Testing Z connection... OK
+    Testing E connection... OK
+  ```
 
 - Change parameter and save
   - By LCD12864: 
