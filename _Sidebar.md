@@ -14,5 +14,5 @@
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
- - [MKS TFT WIFI](MKS TFT WIFI)
+  - [MKS TFT WIFI](MKS TFT WIFI)
 - FAQ
