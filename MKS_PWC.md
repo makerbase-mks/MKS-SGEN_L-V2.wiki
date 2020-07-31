@@ -12,7 +12,7 @@
 ![with 12864](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwc12864.jpg)
 
 - Firmware setting
-    -  Configuration.h： #define PS_ON_PIN  11(根据Sgen_L V2.0设置)
+    -  Configuration.h： #define PS_ON_PIN  P1_28
 
 - How to use it
     -  Add " **----** " at the end of the gcode file
@@ -24,7 +24,7 @@
 ![with tft35](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwctft35.jpg)
 
 - Parameter setting
-    -  文字说明设置方法
+    -  Settings -> Config -> Advance -> power off dection module select **PWC**
 
 - How to use it
     -  文字说明使用过程
