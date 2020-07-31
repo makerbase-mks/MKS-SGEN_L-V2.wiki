@@ -22,6 +22,8 @@ You can directly configure the firmware with the desired parameters from your br
 - IF you download official marlin,you need change parameters suitable for MKS SGEN_L V2.0 board:
     - platformio.ini："default_envs = **LPC1769**"
     - configuration.h:"#define MOTHERBOARD **BOARD_MKS_SGEN_L_V2**"
+    - configuration.h:"#define SERIAL_PORT **-1**" // for communication with MKS TFT series
+    - configuration.h:"#define SERIAL_PORT_2 **0**" // for communication with MKS TFT series
 
 - IF you download the version of MKS,the configure is ok,you don't need to change it.
 
