@@ -8,10 +8,11 @@
   - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
   - [MKS TFT35/70](Display_MKS_TFT35/70)
   - [LCD12864/2004](LCD12864_2004)
-  - MKS TFT WIFI
   - [3D Touch](3D_TOUCH)
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
+- Extended use
+ - [MKS TFT WIFI](MKS TFT WIFI)
 - FAQ
