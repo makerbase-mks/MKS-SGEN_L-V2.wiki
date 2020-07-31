@@ -12,10 +12,30 @@
 ![with 12864](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwc12864.jpg)
 
 - Firmware setting
-    -  Configuration.h： #define PS_ON_PIN  P1_28
+    -  Configuration.h：
+    ```
+    // Enable Power Supply Control
+    #define PSU_CONTROL
+    #define PSU_ACTIVE_HIGH true
+    ```
+    -  In pins_MKS_SGEN_L_V2.h add：
+    ```
+    //
+    // Power Supply Control
+    //
+    #if ENABLED(PSU_CONTROL)
+    #ifndef PS_ON_PIN
+      #define PS_ON_PIN        P1_23     //PW_OFF, you need change it to other pin
+    #endif
+    #ifndef KILL_PIN
+      #define KILL_PIN          P1_28    //PW_DET, you need change it to other pin
+    #endif
+    #define KILL_PIN_INVERTING  true  //true : HIGH level trigger
+    #endif
+    ```
 
 - How to use it
-    -  Add " **----** " at the end of the gcode file
+    -  Add " **M81** " at the end of the gcode file
     -  When the gcode file is printed,3d printer will automatically turning off
 
 # Work with MKS TFT35
