@@ -16,6 +16,8 @@
     - configuration.h:"#define SERIAL_PORT **-1**" 
     - configuration.h:"#define SERIAL_PORT_2 **0**" 
 
+- When testing or using MKS TFT35, MKS SGEN_L should not be connected with USB cable because of serial port conflict
+
 - Test process
   - Send Gcode M114 by MKS TFT35:
   - If not ok,you will get nothing,change **Baud rate**:
