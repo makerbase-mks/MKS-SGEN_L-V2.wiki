@@ -25,8 +25,9 @@
 
 - Parameter setting
     -  Settings -> Config -> Advance -> power off dection module select **PWC**
+    -  Settings -> Config -> Advance -> Auto Shutdown after print select **YES**
 
 - How to use it
-    -  文字说明使用过程
+    -  Select Option in the print interface and set the PWC button Manual to Auto
 
 
