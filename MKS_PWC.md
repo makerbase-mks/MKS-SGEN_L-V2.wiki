@@ -25,12 +25,12 @@
     //
     #if ENABLED(PSU_CONTROL)
     #ifndef PS_ON_PIN
-      #define PS_ON_PIN        P1_23     //PW_OFF, you need change it to other pin
+      #define PS_ON_PIN         P1_23    //PW_OFF, you can change it to other pin
     #endif
     #ifndef KILL_PIN
-      #define KILL_PIN          P1_28    //PW_DET, you need change it to other pin
+      #define KILL_PIN          P1_28    //PW_DET, you can change it to other pin
     #endif
-    #define KILL_PIN_INVERTING  true  //true : HIGH level trigger
+    #define KILL_PIN_INVERTING  true     //true : HIGH level trigger
     #endif
     ```
 
