@@ -29,7 +29,12 @@
     -  Configuration.h： #define NUM_SERVOS 1 
 
 - 4.Set pin port for servos
-    -  针对 sgen_l v2.0说明配置值
+    ```
+    //
+    // Servos
+    //
+    #define SERVO0_PIN                         P1_23  // SERVO P1.23
+    ```
 
 - 5.Enable  EEPROM_SETTINGS for store parameters 
     -  Configuration.h：  #define EEPROM_SETTINGS  
@@ -38,7 +43,7 @@
     -  Configuration.h： #define Z_MIN_PROBE_ENDSTOP_INVERTING false
 
 - 7.Set pin port of 3D touch connection
-    -  Configuration.h：#define Z_MIN_PROBE_PIN 32 ；分别针对sgen_l说明配置值
+    -  Configuration.h：#define Z_MIN_PROBE_PIN P1_24 (Connect to Z-MAX)
 
 - 8.Set probe to nozzle offset to measurement before
     -  Configuration.h：#define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 } //Measure probe to nozzle offset
