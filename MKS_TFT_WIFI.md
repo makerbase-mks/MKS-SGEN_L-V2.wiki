@@ -44,6 +44,7 @@
 
   - START (Download ESP3D WIFI firmware)
     - Click START button and reconnect WIFI's VCC to USB to serial port module's 5V
+    - Downloading, Download panel 1 display:    AP:  BE-DD-C2-2C-DA-BB  STA:  BC-DD-C2-2C-DA-BB
     - Execute download and prompt download is successful
 
   - Connect ESP3D wifi
