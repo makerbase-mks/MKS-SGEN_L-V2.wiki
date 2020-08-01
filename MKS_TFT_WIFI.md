@@ -55,6 +55,13 @@
   
   - Connect to motherboard
     - Use Dupont wires connect to SGEN_L V2, But the TX RX line needs to be cross-connected, we will fix SGEN_L Serial3 interface in the next version
+    ```
+    MKS TFT WIIF                   MKS SGEN_L V2
+    VCC            connect to      5V
+    GND            connect to      GND
+    TXD            connect to      RX3
+    RXD            connect to      TX3
+    ```
     - SGNE_L motherbaod firmware settings
     ```
     // In Configuration.h file
