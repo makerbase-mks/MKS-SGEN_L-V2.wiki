@@ -62,7 +62,7 @@
     #define SERIAL_PORT_2 3   // Use MKS SGEN_L V2 serial3
     #define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER  // can view the IP address in LCD12864
     
-    // computer -> C:\Users\Administrator\.platformio\packages\framework-arduino-lpc176x\cores\arduino  HardwareSerial.h file
+    // C:\Users\Administrator\.platformio\packages\framework-arduino-lpc176x\cores\arduino  HardwareSerial.h file
     /**********The original**********/         Change like this              /**********The new**********/  
     } else if (UARTx == LPC_UART3) {                                         } else if (UARTx == LPC_UART3) {
       // Initialize UART2 pin connect                                          // Initialize UART3 pin connect
