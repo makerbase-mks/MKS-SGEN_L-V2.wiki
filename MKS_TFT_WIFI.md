@@ -3,9 +3,9 @@
   - If you want to directly use MKS TFT WIFI on MKS SGEN_L V2, you can to do the following
   ```
                                 MKS TFT WIFI self firmware                        ESP3D WIFI firmware
-  Web control                   By MKS coold
+  Control                       By MKS cloud                                      By Web
   Transfer gcode file           Support                                           Support
-  transfer speed                ≈120Kb                                            Slower than MKS TFT WIFI
+  Transfer speed                ≈120Kb                                            Slower than MKS TFT WIFI
   Applications                  Web file transfer + control                       Web control
   ```
 
@@ -46,7 +46,7 @@
     - Execute download and prompt download is successful
 
   - Connect ESP3D wifi
-    - Restart the WIFI module, your phone or laptop can detect ESP3D WIFI
+    - Disconnect S1, restart the WIFI module, your phone or laptop can detect ESP3D WIFI
     - SSID : **ESP3D**      password : **12345678**   Default AP mode
     - Use ladtop connect to ESP3D wifi and Upload **index.html.gz**
     - Setting ESP3D to STA mode and connect to your network
