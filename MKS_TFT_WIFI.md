@@ -11,7 +11,7 @@
 
 # Tools and preparation
   - Download bin file tool [flash_download_tool](https://raw.githubusercontent.com/makerbase-mks/MKS-SGEN_L-V2/master/Tools/flash_download_tool_v3.8.5_1.zip) 
-  - Vscode, build ESP3D firmware, like build marlin. you can diretly download mks provide [ESP3D firmware bin file](https://raw.githubusercontent.com/makerbase-mks/MKS-SGEN_L-V2/master/Tools/ESP3D%20firmware.rar)
+  - Vscode, build [ESP3D firmware source](https://github.com/luc-github/ESP3D), like build marlin. you can diretly download mks provide [ESP3D firmware bin file](https://raw.githubusercontent.com/makerbase-mks/MKS-SGEN_L-V2/master/Tools/ESP3D%20firmware.rar)
   - ESP3D Filesystem [index.html.gz](https://raw.githubusercontent.com/makerbase-mks/MKS-SGEN_L-V2/master/Tools/index.html.gz)
   - USB to serial port module, like CH340, PL2302 and so on
   - Electric soldering iron and some Dupont wires
