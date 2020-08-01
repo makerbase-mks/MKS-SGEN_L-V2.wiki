@@ -50,7 +50,7 @@
   - Connect ESP3D wifi
     - Disconnect S1, restart the WIFI module, your phone or laptop can detect ESP3D WIFI
     - SSID : **ESP3D**      password : **12345678**   Default AP mode
-    - Use ladtop connect to ESP3D wifi and Upload **index.html.gz**
+    - Use ladtop connect to ESP3D wifi and Upload ESP3D Filesystem **index.html.gz**
     - Setting ESP3D to STA mode and connect to your network
   
   - Connect to motherboard
