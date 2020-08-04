@@ -19,8 +19,12 @@
 - When testing or using MKS TFT35, MKS SGEN_L should not be connected with USB cable because of serial port conflict
 
 - Test process
-  - Send Gcode M114 by MKS TFT35:
-  - If not ok,you will get nothing,change **Baud rate**:
+  - Send Gcode M114 by MKS TFT35: **Settings** -> **Config** -> **Gcode**  send M114
+  - If not ok,you will get nothing,change **Baud rate**:**Settings** -> **Config** -> **Baud rate config** 
   - Then send Gcode M114 again,until you get info like this: 
-
+```
+OK
+X:0.00 Y:0.00 Z:0.00 E:0.00 Count X:0 Y:0 Z:0
+OK 
+```
 
