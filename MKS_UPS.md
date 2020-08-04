@@ -21,32 +21,13 @@
 ![wiring](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/ups12864.jpg)
 
 # MKS SGEN_L Firmware setting
-- Configuration_adv.h：Enable POWER_LOSS_RECOVERY and set UPS parameter
-```
-  /**
-   * Continue after Power-Loss (Creality3D)
-   *
-   * Store the current state to the SD Card at the start of each layer
-   * during SD printing. If the recovery file is found at boot time, present
-   * an option on the LCD screen to continue the print from the last-known
-   * point in the file.
-   */
-  #define POWER_LOSS_RECOVERY
-  #if ENABLED(POWER_LOSS_RECOVERY)
-    #define PLR_ENABLED_DEFAULT        true   // Power Loss Recovery enabled by default. (Set with 'M413 Sn' & M500)
-    #define BACKUP_POWER_SUPPLY               // Backup power / UPS to move the steppers on power loss
-    #define POWER_LOSS_ZRAISE          20     // (mm) Z axis raise on resume (on power loss with UPS), If use MKS TFT35, need set it to 0mm
-    #define POWER_LOSS_PIN             P2_00  // Pin to detect power loss. Set to -1 to disable default pin on boards without module.
-    #define POWER_LOSS_STATE           HIGH   // State of pin indicating power loss
-    //#define POWER_LOSS_PULL                 // Set pullup / pulldown as appropriate
-    //#define POWER_LOSS_PURGE_LEN     20     // (mm) Length of filament to purge on resume
-    //#define POWER_LOSS_RETRACT_LEN   10     // (mm) Length of filament to retract on fail. Requires backup power.
-
-    // Without a POWER_LOSS_PIN the following option helps reduce wear on the SD card,
-    // especially with "vase mode" printing. Set too high and vases cannot be continued.
-    #define POWER_LOSS_MIN_Z_CHANGE    0.05   // (mm) Minimum Z change before saving power-loss data
-  #endif
-```
+- Configuration_adv.h：
+  - Enable #define POWER_LOSS_RECOVERY
+  - Set #define PLR_ENABLED_DEFAULT      true
+  - Enable #define BACKUP_POWER_SUPPLY
+  - Set #define POWER_LOSS_ZRAISE            20
+  - Set #define POWER_LOSS_PIN             P2_00
+  - Set #define POWER_LOSS_STATE           HIGH
 
 # How to use
 - Work with MKS TFT35
