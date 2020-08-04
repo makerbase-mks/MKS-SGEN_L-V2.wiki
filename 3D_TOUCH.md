@@ -25,7 +25,7 @@
 - 2.Enable  AUTO_BED_LEVELING_BILINEAR
     -  Configuration.h： #define AUTO_BED_LEVELING_BILINEAR
 
-- 3.Enable SERVOS
+- 3.Enable and set SERVOS number
     -  Configuration.h： #define NUM_SERVOS 1 
 
 - 4.Set pin port for servos
@@ -46,8 +46,16 @@
 - 9.Set distance between probe and the edge of the hotbed to prevent the probe from exceeding the hotbed
     -  Configuration.h：#define MIN_PROBE_EDGE 10
 
-- 10.Setting leveling range
-    -  Configuration.h：PROBE_SELECTED && !IS_KINEMATIC
+- 10.Enable leveling range
+    -  Configuration_adv.h
+    ```
+    #if PROBE_SELECTED && !IS_KINEMATIC
+      #define MIN_PROBE_EDGE_LEFT MIN_PROBE_EDGE
+      #define MIN_PROBE_EDGE_RIGHT MIN_PROBE_EDGE
+      #define MIN_PROBE_EDGE_FRONT MIN_PROBE_EDGE
+      #define MIN_PROBE_EDGE_BACK MIN_PROBE_EDGE
+    #endif
+    ```
 
 - 11.Set the number of grid points 3*3 
     -  Configuration.h：#define GRID_MAX_POINTS_X 3
