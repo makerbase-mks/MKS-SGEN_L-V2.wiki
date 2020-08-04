@@ -16,15 +16,29 @@
 ![sgenlfes](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgenlfes.jpg)
 
 # MKS SGEN_L Firmware setting
-- 文字说明设置方法
+**If you use MKS FES on MKS TFT35, you need's setting marlin firmware**
+- In configuration.h
+  - Enable #define FILAMENT_RUNOUT_SENSOR
+  - Enable #define NOZZLE_PARK_FEATURE
+  
+- In pins_MKS_SGEN_L_V2.h
+  - Add #define FIL_RUNOUT_PIN     P1_24 //You can change to other pin
 
+- In confiuration_adv.h
+  - Enable #define ADVANCED_PAUSE_FEATURE
+  
 # How to use
 - Work with MKS TFT35
   - Parameter setting
-    -  文字说明设置方法
+    - MKS FES on MKS TFT35, you need connect to PB1
+    - Settings -> Config -> Adavance -> Next -> PB1_trigger_Level = Low
+    - Settings -> Config -> Adavance -> Next -> disable PB0 and PB1 function = NO
+
   - Usage method
-    -  文字说明配合MKS TFT35使用方法
+    - If the material is interrupted or out of material during printing, it will be triggered and enter the pause interface
+    - You need reload supplies and resume printing
 
 - Work with LCD12864
   - Usage method
-    -  文字说明配合LCD12864使用方法
+    - If the material is interrupted or out of material during printing, it will be triggered and enter the pause interface
+    - You need reload supplies and resume printing
