@@ -29,7 +29,7 @@
     -  Configuration.h： #define NUM_SERVOS 1 
 
 - 4.Set pin port for servos
-    -  Configuration.h： #define SERVO0_PIN           P1_23  // SERVO P1.23
+    -  pins_MKS_SGEN_L_V2.h： #define SERVO0_PIN           P1_23  // SERVO P1.23
 
 - 5.Enable  EEPROM_SETTINGS for store parameters 
     -  Configuration.h：  #define EEPROM_SETTINGS  
