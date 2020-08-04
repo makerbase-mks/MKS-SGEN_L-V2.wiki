@@ -27,4 +27,4 @@
         X:0.00 Y:0.00 Z:0.00 E:0.00 Count X:0 Y:0 Z:0
         OK 
 ```
-
+  - If always unsuccessful,maybe you need refresh firmware of the motherboard.
