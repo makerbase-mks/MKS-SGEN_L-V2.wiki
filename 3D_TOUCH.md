@@ -56,32 +56,17 @@
 
 - 11.Set the number of grid points 3*3 
     -  Configuration.h：#define GRID_MAX_POINTS_X 3
-- 12.In src -> gcode -> calibrate -> G28.cpp add set_bed_leveling_enabled(true) last
+- 12.Add  **set_bed_leveling_enabled(true);** at the end of file:**src -> gcode -> calibrate -> G28.cpp** 
 
 # 3D Touch replace z-axis endstop
 -  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
 
 -  Firmware setting(after normal firmware setting)
-   - 1.Set Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN in configuration.h in file
+   - 1.Enable Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN 
+      -  Configuration.h#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+
+   - 2.Enable E_SAFE_HOMING,set Z_SAFE_HOMING_X_POINT,Z_SAFE_HOMING_Y_POINT in Configuration.h
      ```
-     /**
-     * Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
-     *
-     * Enable this option for a probe connected to the Z Min endstop pin.
-     */
-     #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
-     ```
-   - 2.Set E_SAFE_HOMING in configuration.h file
-     ```
-     // Use "Z Safe Homing" to avoid homing with a Z probe outside the bed area.
-     //
-     // With this feature enabled:
-     //
-     // - Allow Z homing only after X and Y homing AND stepper drivers still enabled.
-     // - If stepper drivers time out, it will need X and Y homing again before Z homing.
-     // - Move the Z probe (or nozzle) to a defined XY point before Z Homing when homing all axes (G28).
-     // - Prevent Z homing when the Z probe is outside bed area.
-     //
      #define Z_SAFE_HOMING
 
      #if ENABLED(Z_SAFE_HOMING)
