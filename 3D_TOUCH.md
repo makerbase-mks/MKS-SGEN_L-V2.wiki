@@ -29,12 +29,7 @@
     -  Configuration.h： #define NUM_SERVOS 1 
 
 - 4.Set pin port for servos
-    ```
-    //
-    // Servos
-    //
-    #define SERVO0_PIN                         P1_23  // SERVO P1.23
-    ```
+    -  Configuration.h： #define SERVO0_PIN           P1_23  // SERVO P1.23
 
 - 5.Enable  EEPROM_SETTINGS for store parameters 
     -  Configuration.h：  #define EEPROM_SETTINGS  
@@ -63,17 +58,10 @@
 
 -  Firmware setting(after normal firmware setting)
    - 1.Enable Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN 
-      -  Configuration.h#define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+      -  Configuration.h: #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
 
    - 2.Enable E_SAFE_HOMING,set Z_SAFE_HOMING_X_POINT,Z_SAFE_HOMING_Y_POINT in Configuration.h
-     ```
-     #define Z_SAFE_HOMING
-
-     #if ENABLED(Z_SAFE_HOMING)
-      #define Z_SAFE_HOMING_X_POINT ((X_BED_SIZE) / 2)    // X point for Z homing when homing all axes (G28).
-      #define Z_SAFE_HOMING_Y_POINT ((Y_BED_SIZE) / 2)    // Y point for Z homing when homing all axes (G28).
-     #endif
-     ```
+      -  Configuration.h:  #define Z_SAFE_HOMING
 
 # Adjust Z offset
 -  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
