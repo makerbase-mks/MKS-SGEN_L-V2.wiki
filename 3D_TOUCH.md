@@ -51,7 +51,7 @@
 
 - 11.Set the number of grid points 3*3 
     -  Configuration.h：#define GRID_MAX_POINTS_X 3
-- 12.Add  **set_bed_leveling_enabled(true);** at the end of file:**src -> gcode -> calibrate -> G28.cpp** 
+- 12.Add  "**set_bed_leveling_enabled(true);**" at the end of file:"**src -> gcode -> calibrate -> G28.cpp**" 
 
 # 3D Touch replace z-axis endstop
 -  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
