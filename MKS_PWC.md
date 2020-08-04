@@ -13,16 +13,11 @@
 
 - Firmware setting
     -  Configuration.h：
-    ```
-    // Enable Power Supply Control
-    #define PSU_CONTROL
-    #define PSU_ACTIVE_HIGH true
-    ```
+       - Enable #define PSU_CONTROL
+       - Set #define PSU_ACTIVE_HIGH true
+
     -  In pins_MKS_SGEN_L_V2.h add：
     ```
-    //
-    // Power Supply Control
-    //
     #if ENABLED(PSU_CONTROL)
     #ifndef PS_ON_PIN
       #define PS_ON_PIN         P1_23    //PW_OFF, you can change it to other pin
