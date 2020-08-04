@@ -23,8 +23,8 @@
   - If not ok,you will get nothing,change **Baud rate**:**Settings** -> **Config** -> **Baud rate config** 
   - Then send Gcode M114 again,until you get info like this: 
 ```
-OK
-X:0.00 Y:0.00 Z:0.00 E:0.00 Count X:0 Y:0 Z:0
-OK 
+        OK
+        X:0.00 Y:0.00 Z:0.00 E:0.00 Count X:0 Y:0 Z:0
+        OK 
 ```
 
