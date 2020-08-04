@@ -39,13 +39,13 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
   - Enable EEPROM to store parameters set by LCD
     -  Configuration.h:#define EEPROM_SETTINGS
   - Enable uart mode
-    -  Configuration.h:#define X_DRIVER_TYPE  TMC2208 (TMC2225 and TMC2208 setting method is the same)
+    -  Configuration.h:#define X_DRIVER_TYPE  TMC2208 //TMC2225 and TMC2208 setting method is the same
   - Set current and microsteps
-    -  Configuration_adv.h:#define X_CURRENT       800 (Set current to 800*1.414 ma,peak current=Value*1.414)
-    -  Configuration_adv.h:#define X_MICROSTEPS    16  (Set MICROSTEPS, 16 recommended)
+    -  Configuration_adv.h:#define X_CURRENT       800 //Set current to 800*1.414 ma,peak current=Value*1.414
+    -  Configuration_adv.h:#define X_MICROSTEPS    16  //Set MICROSTEPS, 16 recommended
   - Enable low-speed Stealthchop,high-speed Spreadcycle
-    -  Configuration_adv.h:#define HYBRID_THRESHOLD            (enable HYBRID_THRESHOLD)
-    -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  (Set the speed of mode conversion)
+    -  Configuration_adv.h:#define HYBRID_THRESHOLD           // enable HYBRID_THRESHOLD
+    -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100 //Set the speed of mode conversion
 
 - Uart mode test
   - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
