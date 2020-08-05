@@ -65,7 +65,7 @@
 -  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
 
 -  Firmware setting(after normal firmware setting)
-   - 1.Configuration.h 
+   - Configuration.h 
       -  Enable: #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
       -  Enable: #define Z_SAFE_HOMING
       -  Disable: //#define Z_MIN_PROBE_PIN P1_24
