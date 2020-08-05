@@ -13,8 +13,8 @@
 - MKS TFT35 and MKS SGEN_L each has its own firmware.Before test, MKS TFT35 and MKS SGEN_L V2.0 must have refresh firmware.
 
 - IF you use official marlin on MKS SGEN_L V2.0,you need change parameters suitable for communication with MKS TFT35:
-    - configuration.h:"#define SERIAL_PORT **-1**" 
-    - configuration.h:"#define SERIAL_PORT_2 **0**" 
+    - Set #define SERIAL_PORT **-1**  in configuration.h
+    - Set #define SERIAL_PORT_2 **0**   in configuration.h
 
 - When testing or using MKS TFT35, MKS SGEN_L should not be connected with USB cable because of serial port conflict
 
