@@ -38,7 +38,7 @@
     -  Configuration.h： #define Z_MIN_PROBE_ENDSTOP_INVERTING false
 
 - 7.Set pin port of 3D touch connection
-    -  Configuration.h：#define Z_MIN_PROBE_PIN P1_24 (Connect to Z-MAX)
+    -  Configuration.h：#define Z_MIN_PROBE_PIN P1_24 
 
 - 8.Set probe to nozzle offset to measurement before
     -  Configuration.h：#define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 } //Measure probe to nozzle offset
@@ -65,11 +65,10 @@
 -  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
 
 -  Firmware setting(after normal firmware setting)
-   - 1.Enable Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN 
-      -  Configuration.h: #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
-
-   - 2.Enable E_SAFE_HOMING,set Z_SAFE_HOMING_X_POINT,Z_SAFE_HOMING_Y_POINT in Configuration.h
-      -  Configuration.h:  #define Z_SAFE_HOMING
+   - 1.Configuration.h 
+      -  Enable: #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
+      -  Enable: #define Z_SAFE_HOMING
+      -  Disable: //#define Z_MIN_PROBE_PIN P1_24
 
 # Adjust Z offset
 -  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
