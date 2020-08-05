@@ -16,7 +16,7 @@
        - Enable #define PSU_CONTROL
        - Set #define PSU_ACTIVE_HIGH true
 
-    -  In pins_MKS_SGEN_L_V2.h add：
+    -  Add the following text at the end of pins_MKS_SGEN_L_V2.h：
     ```
     #if ENABLED(PSU_CONTROL)
     #ifndef PS_ON_PIN
@@ -43,6 +43,6 @@
     -  Settings -> Config -> Advance -> Auto Shutdown after print select **YES**
 
 - How to use it
-    -  Select Option in the print interface and set the PWC button Manual to Auto
+    -  When printing,Select Option in the print interface and set the PWC button Manual to Auto
 
 
