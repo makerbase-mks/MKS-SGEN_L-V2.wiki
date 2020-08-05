@@ -2,6 +2,8 @@
 
 - [Used with TMC2209](https://www.youtube.com/watch?v=eF8Mqa2Y3oo),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
 
+- [Used with MKS TFT35](https://www.youtube.com/watch?v=EWMw57MFD3c) 
+
 - [Used with LCD12864 and 3dtouch](https://www.youtube.com/watch?v=r2A0b7XQEaI),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
 
 - [Used with MKS TFT35 and 3dtouch](https://www.youtube.com/watch?v=CB1x841_WYo),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
