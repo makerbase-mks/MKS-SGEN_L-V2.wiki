@@ -12,11 +12,11 @@
 ![with 12864](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwc12864.jpg)
 
 - Firmware setting
-    -  Configuration.h：
+    -  In Configuration.h：
        - Enable #define PSU_CONTROL
        - Set #define PSU_ACTIVE_HIGH true
 
-    -  Add the following text at the end of pins_MKS_SGEN_L_V2.h：
+    -  Add the following text in pins_MKS_SGEN_L_V2.h：
     ```
     #if ENABLED(PSU_CONTROL)
     #ifndef PS_ON_PIN
