@@ -4,7 +4,7 @@
 - MKS TFT70 on Aliexpress  [MKS TFT70](https://www.aliexpress.com/item/32890948123.html)
 
 # Video Tutorials
-- Used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to 待拍摄
+- Used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. It can be referred to [MKS TFT35](https://www.youtube.com/watch?v=EWMw57MFD3c)
 
 # Motherboard connect
 - MKS TFT35 connect MKS SGEN_L V2.0 motherboard by **AUX-1**
