@@ -39,16 +39,16 @@
 ![with tft35](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/pwctft35.jpg)
 
 - MKS SGEN_L V2 firmware settings
--  In Configuration.h：
+    -  In Configuration.h：
        - Enable #define PSU_CONTROL
        - Set #define PSU_ACTIVE_HIGH true
 
     -  Add the following text in pins_MKS_SGEN_L_V2.h：
     ```
-    #if ENABLED(PSU_CONTROL)
-    #ifndef PS_ON_PIN
-      #define PS_ON_PIN         P1_23    //PW_OFF, you can change it to other pin
-    #endif
+        #if ENABLED(PSU_CONTROL)
+        #ifndef PS_ON_PIN
+           #define PS_ON_PIN         P1_23    //PW_OFF, you can change it to other pin
+        #endif
     ```
 
 - MKS TFT35 parameter setting
