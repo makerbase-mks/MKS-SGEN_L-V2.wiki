@@ -32,6 +32,7 @@
 # How to use
 - Work with MKS TFT35
   - Parameter setting and Usage method
+    -  Settings -> Config -> Machine -> Position settings -> Z-axis pause position(relative position) = POWER_LOSS_ZRAISE (Configuration_adv.h file)
     -  Settings -> Config -> Advance -> power off dection module select **UPS**    
 
 - Work with LCD12864
