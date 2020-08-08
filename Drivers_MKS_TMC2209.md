@@ -60,6 +60,7 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
     Testing Z connection... OK
     Testing E connection... OK
   ```
+**Note: You must use DC12-24V power supply, not just USB power supply. Otherwise, TMC will report an error**
 
 - Change parameter and save
   - By LCD12864: 
