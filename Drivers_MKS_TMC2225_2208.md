@@ -48,13 +48,14 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 - Uart mode test
   - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
+
+ **Note: You must use DC12-24V power supply, not just USB power supply. Otherwise, TMC will report an error**
  ```
     Testing X connection... OK
     Testing Y connection... OK
     Testing Z connection... OK
     Testing E connection... OK
   ```
-**Note: You must use DC12-24V power supply, not just USB power supply. Otherwise, TMC will report an error**
 
 - Change parameter and save
   - By LCD12864: 
