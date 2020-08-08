@@ -27,13 +27,13 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
 
 # Uart mode set(take X axis as example)
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=6RcrgmNvyeA)
-```
+  ```
   TMC UART moder set
      O O O  M0
      O O O  M1
      O=O O  M2
      O O 
-```
+  ```
 - Uart mode firmware set
   - Enable EEPROM to store parameters set by LCD
     -  Configuration.h:#define EEPROM_SETTINGS
