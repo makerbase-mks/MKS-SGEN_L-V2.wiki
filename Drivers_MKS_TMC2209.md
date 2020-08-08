@@ -54,6 +54,7 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
 
 - Uart mode test
   - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
+
   **Note: You must use DC12-24V power supply, not just USB power supply. Otherwise, TMC will report an error**
   ```
     Testing X connection... OK
