@@ -54,6 +54,7 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference
     Testing Z connection... OK
     Testing E connection... OK
   ```
+**Note: You must use DC12-24V power supply, not just USB power supply. Otherwise, TMC will report an error**
 
 - Change parameter and save
   - By LCD12864: 
