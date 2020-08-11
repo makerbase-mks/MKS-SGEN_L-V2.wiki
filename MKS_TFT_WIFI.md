@@ -27,6 +27,7 @@
   - Run flash_download_tool and setting
     - Run flash_download_tool -> Select **Developer Mode** -> Select **ESP8266 DownloadTool**
     - SPIDownload page settings
+
     ![SPIDownload_page_settings](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/SPIDownload_page_settings.png)    
 
   - ERASE (Erase the original firmware)
