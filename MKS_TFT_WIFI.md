@@ -27,17 +27,8 @@
   - Run flash_download_tool and setting
     - Run flash_download_tool -> Select **Developer Mode** -> Select **ESP8266 DownloadTool**
     - SPIDownload page settings
-    ```
-    √      firmware.bin      ... @   0x000000
-    √      esp3d.spiffs.bin  ... @   0x100000
-    CrystalFreq : 26M
-    SPI SPEED   : 40MHZ
-    SPI MODE    : DIO
-    FLASH SIZE  : 4Mbit
-    √      DoNotChgBin
-    COM         : COM* (Choose according to your actual COM)
-    BAUD        : 921600
-    ```
+    ![SPIDownload_page_settings](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/SPIDownload_page_settings.png)    
+
   - ERASE (Erase the original firmware)
     - Click ERASE button and reconnect WIFI's VCC to USB to serial port module's 5V
     - Execute download and prompt download is successful
