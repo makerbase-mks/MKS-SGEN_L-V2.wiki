@@ -14,7 +14,7 @@ We suggest you download it because configure(platformio.ini,configuration.h) is 
 - You can download official marlin from here [Marlin 2.x.x](https://marlinfw.org/meta/download/),
 we usually download the firmware LATEST RELEASE, just below the word DOWNLOAD. There, click on the 2.0.x.zip link.
 
-- In the future you can use MKS TOOL to download marlin from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),
+- You can use MKS TOOL to download marlin from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),
 You can directly configure the firmware with the desired parameters from your browser and download it later.
 
 
