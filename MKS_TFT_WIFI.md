@@ -4,10 +4,10 @@
   - The difference between  MKS TFT WIFI firmware and ESP3D firmware
      ```
                                 MKS TFT WIFI firmware                          ESP3D firmware
-  Control                       By MKS cloud                                      By Web
-  Transfer gcode file           Support                                           Support
-  Transfer speed                ≈120Kb                                            Slower than MKS TFT WIFI
-  Applications                  Web file transfer + control                       Web control
+     Control                       By MKS cloud                                      By Web
+     Transfer gcode file           Support                                           Support
+     Transfer speed                ≈120Kb                                            Slower than MKS TFT WIFI
+     Applications                  Web file transfer + control                       Web control
      ```
 
 # Tools and preparation
