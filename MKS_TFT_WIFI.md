@@ -23,7 +23,7 @@
     - WIFI's TX connect to USB to serial port module's TX
     - WIFI's RX connect to USB to serial port module's RX
     - WIFI's GND connect to USB to serial port module's GND
-    - WIFI's VCC connect to USB to serial port module's 5V (But we need disconnect)
+    - WIFI's VCC connect to USB to serial port module's 5V
   
   - 2.Run flash_download_tool and setting
     - Run flash_download_tool -> Select **Developer Mode** -> Select **ESP8266 DownloadTool**
@@ -32,13 +32,10 @@
     ![SPIDownload_page_settings](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/SPIDownload_page_settings.png)    
 
   - 3.ERASE (Erase the original firmware)
-    - Click ERASE button and reconnect WIFI's VCC to USB to serial port module's 5V
-    - Execute download and prompt download is successful
+    - Click ERASE button, then disconnect and reconnect WIFI's VCC to USB to serial port module's 5V
 
   - 4.START (Download ESP3D WIFI firmware)
-    - Click START button and reconnect WIFI's VCC to USB to serial port module's 5V
-    - Downloading, Download panel 1 display:  Display information
-    - Execute download and prompt download is successful
+    - Click START button, then disconnect and reconnect WIFI's VCC to USB to serial port module's 5V
 
   - 5.Connect ESP3D wifi
     - Disconnect S1, restart the WIFI module, your phone or laptop can detect ESP3D WIFI
