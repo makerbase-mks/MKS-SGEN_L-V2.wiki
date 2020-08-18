@@ -1,8 +1,9 @@
 # Description
-  - If you use MKS SGEN_L V2 + MKS TFT35 + MKS TFT WIFI, you can directly use MKS TFT WIFI on MKS TFT35, you don’t need to do the following.
-  - If you want to directly use MKS TFT WIFI on MKS SGEN_L V2, you can to do the following
+  - If you use MKS SGEN_L V2 + MKS TFT24/35/70 + MKS TFT WIFI, you can use MKS TFT WIFI on MKS TFT24/35/70, don’t need to use ESP3D firmware.
+  - If you don't have MKS TFT24/35/70 and want to directly use MKS TFT WIFI on MKS SGEN_L V2, you have to use ESP3D firmware on MKS TFT WIFI.
+  - The difference between  MKS TFT WIFI firmware and ESP3D firmware
   ```
-                                MKS TFT WIFI self firmware                        ESP3D WIFI firmware
+                                MKS TFT WIFI firmware                          ESP3D firmware
   Control                       By MKS cloud                                      By Web
   Transfer gcode file           Support                                           Support
   Transfer speed                ≈120Kb                                            Slower than MKS TFT WIFI
