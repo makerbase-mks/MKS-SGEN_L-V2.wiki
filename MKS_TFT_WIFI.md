@@ -93,7 +93,7 @@
           }
           ```
   
-  - Connect ESP3D IP
+  - 7.Connect ESP3D IP
     - Control SGEN_L V2 motherboard by Web
     - Upload gcode file by Web (The actual test is slow, not recommended)
     
