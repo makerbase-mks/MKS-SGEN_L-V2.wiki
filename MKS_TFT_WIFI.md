@@ -55,27 +55,43 @@
        TXD            connect to      RX3
        RXD            connect to      TX3
        ```
-    - SGNE_L motherbaod firmware settings
-    ```
-    // In Configuration.h file
-    #define SERIAL_PORT -1
-    #define SERIAL_PORT_2 3   // Use MKS SGEN_L V2 serial3
-    #define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER  // can view the IP address in LCD12864
-    
-    // C:\Users\Administrator\.platformio\packages\framework-arduino-lpc176x\cores\arduino  HardwareSerial.h file
-    /**********The original**********/         Change like this              /**********The new**********/  
-    } else if (UARTx == LPC_UART3) {                                         } else if (UARTx == LPC_UART3) {
-      // Initialize UART2 pin connect                                          // Initialize UART3 pin connect
-      PinCfg.Funcnum = 1;                                                      PinCfg.Funcnum = 3;
-      PinCfg.OpenDrain = 0;                                                    PinCfg.OpenDrain = 0;
-      PinCfg.Pinmode = 0;                                                      PinCfg.Pinmode = 0;
-      PinCfg.Pinnum = 0;                                                       PinCfg.Pinnum = 28;
-      PinCfg.Portnum = 0;                                                      PinCfg.Portnum = 4;
-      PINSEL_ConfigPin(&PinCfg);                                               PINSEL_ConfigPin(&PinCfg);
-      PinCfg.Pinnum = 1;                                                       PinCfg.Pinnum = 29;
-      PINSEL_ConfigPin(&PinCfg);                                               PINSEL_ConfigPin(&PinCfg);
-    }                                                                        }
-    ```
+    - SGNE_L V2 motherboard firmware settings
+       - In Configuration.h  file
+       ```
+       #define SERIAL_PORT -1
+       #define SERIAL_PORT_2 3   // Use MKS SGEN_L V2 serial3
+       #define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER  // can view the IP address in LCD12864
+       ```   
+       
+       - In C:\Users\Administrator\.platformio\packages\framework-arduino-lpc176x\cores\arduino\HardwareSerial.h file
+          Search :
+          ```
+          } else if (UARTx == LPC_UART3) {                                      
+          // Initialize UART2 pin connect                                 
+          PinCfg.Funcnum = 1;                                                
+          PinCfg.OpenDrain = 0;                                               
+          PinCfg.Pinmode = 0;                                                  
+          PinCfg.Pinnum = 0;                                              
+          PinCfg.Portnum = 0;                                                
+          PINSEL_ConfigPin(&PinCfg);                                           
+          PinCfg.Pinnum = 1;                                               
+          PINSEL_ConfigPin(&PinCfg);                                          
+          }                                                     
+          ```
+          Change to:
+          ```
+          } else if (UARTx == LPC_UART3) {
+          // Initialize UART3 pin connect
+          PinCfg.Funcnum = 3;
+          PinCfg.OpenDrain = 0;
+          PinCfg.Pinmode = 0;
+          PinCfg.Pinnum = 28;
+          PinCfg.Portnum = 4;
+          PINSEL_ConfigPin(&PinCfg);
+          PinCfg.Pinnum = 29;
+          PINSEL_ConfigPin(&PinCfg);
+          }
+          ```
   
   - Connect ESP3D IP
     - Control SGEN_L V2 motherboard by Web
