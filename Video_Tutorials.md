@@ -19,3 +19,5 @@
 - [Used with LCD12864 and MKS FES](https://www.youtube.com/watch?v=6Hk5Zk_G968),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
 
 - [Used with MKS TFT35 and MKS FES](https://www.youtube.com/watch?v=LYCn9KCoLLA),used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
+
+- [Use MKS TOOL to configure firmware and set up the user interface](https://www.youtube.com/watch?v=XZh-oBw469s)
