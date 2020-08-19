@@ -16,7 +16,7 @@
 ![sgenlfes](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgenlfes.jpg)
 
 # MKS SGEN_L Firmware setting
-**If you use MKS FES on MKS TFT35, you need's setting marlin firmware**
+**If you use MKS FES on MKS TFT35, you need not setting marlin firmware**
 - In configuration.h
   - Enable #define FILAMENT_RUNOUT_SENSOR
   - Enable #define NOZZLE_PARK_FEATURE
