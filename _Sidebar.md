@@ -12,6 +12,7 @@
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
+  - [MKS TS35 for LPC176x](MKS_TS35)
 - [Tutorials Video](Video_Tutorials)
 - [FAQ Video](Video_FAQ)
 - Extended use
