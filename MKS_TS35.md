@@ -14,4 +14,5 @@
   - Compile marlin firmware and **.pio->build->LPC1769** copy firmware.bin to TF card and insert motherboard update it
 
 # TEST
-  - You can touch it and operating
+  - You can touch it and operating, display like this
+![MKS_SGEN_L_V2_TS35_2](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/MKS_SGEN_L_V2_TS35_2.JPG)
