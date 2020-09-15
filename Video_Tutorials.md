@@ -1,4 +1,4 @@
-- [How to setup]https://www.youtube.com/watch?v=E8DNAklq9eE)This is a basic tutorial showing how to setup the MKS SGEN v2.0 with Marlin firmware and VScode with PlatformIO IDE. Thank you Edward Braiman. 
+- [How to setup](https://www.youtube.com/watch?v=E8DNAklq9eE),This is a basic tutorial showing how to setup the MKS SGEN v2.0 with Marlin firmware and VScode with PlatformIO IDE. Thank you Edward Braiman. 
 
 - [Used with TMC2208](https://www.youtube.com/watch?v=6RcrgmNvyeA),MKS TMC2225 and MKS TMC2208 used on MKS SGEN_L V2.0 is the same as MKS SGEN_L V1.0. 
 
