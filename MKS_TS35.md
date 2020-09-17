@@ -8,8 +8,6 @@
   - Use MKS SGEN_L V2 path [MKS TS35 for MKS SGEN_L marlin](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Firmware/Marlin-bugfix-2.0.x-MKS%20TS35%2BSGEN_L%20V2/Marlin-bugfix-2.0.x.rar)
   
   - You needn't change it. MKS has config is OK.
-   
-  - Compile marlin firmware, **.pio->build->LPC1769** copy firmware.bin to TF card and insert motherboard update it.
 
 # TEST
   - You can touch it and operating, display like this
