@@ -5,7 +5,7 @@
   - MKS TS35 connect to MKS SGEN_L V2 by EXP1/EXP2 interface.
 
 # Marlin firmware setting
-  - Use MKS SGEN_L V2 path [MKS TS35 for MKS SGEN_L marlin](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Firmware/Marlin-bugfix-2.0.x-MKS%20TS35%2BSGEN_L%20V2/Marlin-bugfix-2.0.x.rar), you only setting UI type:
+  - Use MKS SGEN_L V2 path [MKS TS35 for MKS SGEN_L marlin](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Firmware/Marlin-bugfix-2.0.x-MKS%20TS35%2BSGEN_L%20V2/Marlin-bugfix-2.0.x.rar)
   
   - You needn't change it. MKS has config is OK.
    
