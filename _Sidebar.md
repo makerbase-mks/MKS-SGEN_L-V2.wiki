@@ -8,11 +8,11 @@
   - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
   - [MKS TFT35/70](Display_MKS_TFT35/70)
   - [LCD12864/2004](LCD12864_2004)
+  - [MKS TS35](MKS_TS35)
   - [3D Touch](3D_TOUCH)
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
-  - **[MKS TS35 for MKS SGEN_L V1 and V2](MKS_TS35)**
 - [Tutorials Video](Video_Tutorials)
 - [FAQ Video](Video_FAQ)
 - Extended use
