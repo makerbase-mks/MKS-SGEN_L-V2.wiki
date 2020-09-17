@@ -1,5 +1,5 @@
 # How to buy
-  - [MKS TS35 on Aliexpress](https://fr.aliexpress.com/item/1005001446396197.html)
+  - MKS TS35 on Aliexpress [MKS TS35](https://fr.aliexpress.com/item/1005001446396197.html)
 
 # Motherboard connect
   - MKS TS35 connect to MKS SGEN_L V2 by EXP1/EXP2 interface.
