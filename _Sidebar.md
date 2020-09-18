@@ -13,7 +13,8 @@
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
-- [Tutorials Video](Video_Tutorials)
+- [MKS Tutorials Video](Video_Tutorials)
+- [Edward Braiman's Video](Edward_Tutorials)
 - [FAQ Video](Video_FAQ)
 - Extended use
   - [Esp3D on MKS TFT WIFI](MKS_TFT_WIFI)
