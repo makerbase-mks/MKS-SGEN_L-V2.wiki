@@ -13,6 +13,7 @@
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
+  - [RGB LED](RGB_LED)
 - [MKS Tutorials Video](Video_Tutorials)
 - [Edward Braiman's Video](Edward_Tutorials)
 - [FAQ Video](Video_FAQ)
